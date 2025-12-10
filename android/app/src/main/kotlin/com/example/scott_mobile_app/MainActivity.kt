@@ -1,4 +1,4 @@
-package com.example.scott_mobile_app
+package com.rietail.uniformfactory
 
 import io.flutter.embedding.android.FlutterActivity
 
